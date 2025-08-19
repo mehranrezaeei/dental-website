@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+@layer components {
+  .container {
+    @apply max-w-[1280px] mx-auto w-[90%];
+  }
+
+  .btn {
+    @apply text-white font-semibold py-2  px-3 md:px-5  rounded-md shadow-sm;
+  }
+  .linearGradiant {
+    background: var(
+      --Sky-Blue-Linear,
+      linear-gradient(180deg, #e6f6fe 0%, rgba(230, 246, 254, 0) 100%)
+    );
+  }
+}
